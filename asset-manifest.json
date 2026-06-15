@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/Tic-Tac-Tio-App/static/css/main.4b328143.css",
+    "main.css": "/Tic-Tac-Tio-App/static/css/main.277f8327.css",
     "main.js": "/Tic-Tac-Tio-App/static/js/main.e0196680.js",
     "static/js/453.371e8f8a.chunk.js": "/Tic-Tac-Tio-App/static/js/453.371e8f8a.chunk.js",
     "index.html": "/Tic-Tac-Tio-App/index.html",
-    "main.4b328143.css.map": "/Tic-Tac-Tio-App/static/css/main.4b328143.css.map",
+    "main.277f8327.css.map": "/Tic-Tac-Tio-App/static/css/main.277f8327.css.map",
     "main.e0196680.js.map": "/Tic-Tac-Tio-App/static/js/main.e0196680.js.map",
     "453.371e8f8a.chunk.js.map": "/Tic-Tac-Tio-App/static/js/453.371e8f8a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.4b328143.css",
+    "static/css/main.277f8327.css",
     "static/js/main.e0196680.js"
   ]
 }
